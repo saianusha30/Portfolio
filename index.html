@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sai Anusha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Sai Anusha</div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Hi, I'm <span class="highlight">Sai Anusha</span></h1>
+        <p>Frontend Developer | Passionate Learner | Tech Enthusiast</p>
+        <a href="#contact" class="btn">Let's Connect</a>
+      </div>
+      <div class="hero-img">
+        <img src="profile.jpg" alt="Sai Anusha Profile" class="profile-pic-large" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I’m an enthusiastic and detail-oriented software developer passionate about crafting modern, accessible, and responsive web experiences. With a strong foundation in web technologies and a love for learning, I constantly strive to enhance my skills and contribute meaningfully to tech communities and projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project">
+          <h3>Industrial Workers Management System</h3>
+          <p>Designed using HTML, CSS, JS, PHP, and MySQL to automate worker management, attendance, and payroll modules.</p>
+        </div>
+        <div class="project">
+          <h3>Neural Style Transfer</h3>
+          <p>Created a deep learning model using CNNs and VGG19 to blend content and style from images using Python and TensorFlow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:saianusha430@gmail.com">saianusha430@gmail.com</a></p>
+      <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/anusha-dudigam-570218264/" target="_blank">LinkedIn Profile</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Sai Anusha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', function () {
+      const navbar = document.querySelector('.navbar');
+      navbar.classList.toggle('sticky', window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
